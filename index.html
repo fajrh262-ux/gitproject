@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+        display: flex;
+        gap: 20px;
+        }
+        .box{
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        }
+        .m:hover{
+            transform: translateX(30px);
+        }
+        .rotate:hover{
+          transform: rotate(120deg);
+        
+        }
+        .s:hover{
+            transform: scale(1.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="box m"></div>
+    <div class="box rotate"></div>
+    <div class="box s"></div>
+ </div>
+</body>
+</html>
